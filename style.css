@@ -1,0 +1,130 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  
+}
+
+/* Hide scrollbars but keep scrolling */
+html {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE 10+ */
+}
+html::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+}
+
+.mainheader{
+    
+    background-color: rgb(23, 24, 31);
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    gap: 10%;
+    
+
+}
+.mainheader button{
+    height: 50px;
+    width: 100px;
+    border-radius: 2%;
+    background-color: #1b6156;
+}
+
+.search{
+    height: 30%;
+    width: 40%;
+}
+
+.button{
+    
+    display: inline;
+}
+.navbar{
+   
+    padding: auto;
+    height: 40%;
+    width: 100%;
+    display: flex;
+    background-color: #44444E;
+    justify-content: center;
+    align-items: center;
+    gap: 20%;
+    
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+.productbody{
+    height: 500px;
+    width: 100%;
+    background-color: rgb(255, 214, 214);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+.productcard{
+    height: 400px; ;
+    width: 20%;
+    background-color: #715A5A;
+    display: block;
+    justify-content: center;
+    align-items:center;
+}
+.productimage{
+    overflow: hidden;
+    width: 100%;
+    height: 80%;
+
+}
+.productbutton{
+    margin-top: 5%;
+    justify-content: center;
+    text-align: center;
+   
+
+}
+#b {
+    height: 25px;
+    width: 100px;
+    border-radius: 24%;
+    background-color: #D3DAD9;
+}
+.footercon{
+    height: 500px;
+    width: 100%;
+    background-color:#37353E ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1%;
+  
+}
+.footerbox{
+    height: 80%;
+    width: 90%;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+}
+.footerlogo{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-top: 2%;
+    overflow: hidden;
+    display: inline-block;
+}
+.footerlogo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}

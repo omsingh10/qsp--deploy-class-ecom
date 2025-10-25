@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Card</title>
+    <link rel="stylesheet" href="productstyle.css" />
+  </head>
+  <style>
+    body {
+  background-color: #f5d3c4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.product-card {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 15px;
+  width: 450px;
+}
+
+.product-card img {
+  width: 160px;
+  height: 150px;
+  border-radius: 8px;
+  margin-right: 15px;
+  object-fit: cover;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-info h3 {
+  margin: 0;
+  color: #696fc7;
+}
+
+.product-info p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #333;
+}
+
+.product-info button {
+  background-color: #696fc7;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+  </style>
+  <body>
+    <div class="product-card">
+      <img src="women.jpg" alt="Product Image" />
+
+      <div class="product-info">
+        <h4>Women’s Beige Blazer</h4>
+        <p>
+          <h4>The tailored silhouette flatters every body type, while the notched
+          lapel collar and single-button closure add a touch of classic charm.</h4>
+        </p>
+        <p>Quantity: 01</p>
+        <p>Color: Beige</p>
+        <p>Fit: Tailored</p>
+        <p>Material: Soft, breathable fabric blend</p>
+        <p>Return Policy: 7 Days</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+  </body>
+</html>
